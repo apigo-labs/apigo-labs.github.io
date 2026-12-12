@@ -75,9 +75,9 @@ npm run preview -- --base=/website/ --outDir=output/pages-dist --port=4175
 
 ## 内容边界
 
-Community 尚在分阶段开放。本官网不虚构发行包、安装命令、许可证、客户数字或性能结论。AI Gateway 与控制面仓库的状态以对应发布说明为准。
+Community 尚在分阶段开放。本官网不虚构发行包、安装命令、许可证、客户数字或性能结论。Lyra 与控制面仓库的状态以对应发布说明为准。
 
-Lyra 引擎、自动编排与商业策略不属于 Community；企业私有化按闭源容器或二进制授权评估，不承诺交付引擎源代码。企业治理、安全集成和 SLA 须按合同确认。云服务可用能力与价格以 [apigo.ai](https://www.apigo.ai/) 为准。
+Lyra 是网关项目的名称。引擎能力及商业策略以各版本发布范围为准，企业私有化的授权和交付形式另行评估。企业治理、安全集成和 SLA 须按合同确认。云服务可用能力与价格以 [apigo.ai](https://www.apigo.ai/) 为准。
 
 本仓库暂未选择开源许可证。公开可见不等同于授予开源许可；待权利人确认后添加 LICENSE。也不将本官网的许可决定套用于其它 APIGO 组件。
 
@@ -107,7 +107,7 @@ git config --local core.hooksPath .githooks
 
 ## 品牌素材
 
-`public/brand/apigo-logo.png` 为用户提供的官方透明 Logo 原图（588 × 164），保持原始像素和比例；导航、页脚、首屏与产品图共用这一素材。站点图标同样使用完整原图，不再使用临时绘制的 A 标识。
+站点的导航、页脚和产品示意图使用 `public/brand/lyra-logo.png`，浏览器图标使用 `public/brand/lyra-icon.png`。两份资源共用同一个透明背景的 Lyra 标记。APIGO 原 Logo 保存在 `public/brand/apigo-logo.png`。
 
 `public/media/maas-fiber-flow.png` 为本轮生成的装饰性主视觉（1672 × 941），与官方 Logo 分开保存。视觉不包含客户标识或实际业务数据；图片通过本地静态资源加载并在首屏预加载，继续作为首屏主视觉，粒子仅作为独立装饰层叠加，JavaScript 不可用时图片仍然可见；减少动画时保留静态构图。
 

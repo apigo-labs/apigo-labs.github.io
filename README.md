@@ -75,9 +75,9 @@ The example preview URL is `http://127.0.0.1:4175/website/`; choose another free
 
 ## Product and licensing boundaries
 
-Community is being opened in stages. This website does not invent release packages, installation commands, licenses, customer counts, or performance claims. AI Gateway and control-plane availability follow their own release notes.
+Community is being opened in stages. This website does not invent release packages, installation commands, licenses, customer counts, or performance claims. Lyra and control-plane availability follow their own release notes.
 
-Lyra, automatic orchestration, and commercial strategies are outside Community. Enterprise deployment is evaluated through licensed closed-source containers or binaries and does not promise engine source code. Governance, security integrations, and SLAs require an agreed delivery scope. Cloud capabilities and pricing follow [apigo.ai](https://www.apigo.ai/).
+Lyra is the gateway project. Engine features and commercial strategy follow each release's stated scope. Enterprise licensing and delivery formats are evaluated separately. Governance, security integrations, and SLAs require an agreed delivery scope. Cloud capabilities and pricing follow [apigo.ai](https://www.apigo.ai/).
 
 No open-source license has been selected for this repository. Public visibility does not grant an open-source license; add a LICENSE after the rights holder confirms it. This repository's licensing decision does not apply to other APIGO components.
 
@@ -107,7 +107,7 @@ The browser implements Fluent-inspired materials without Windows-native Mica or 
 
 ## Brand assets
 
-`public/brand/apigo-logo.png` is the original transparent Logo supplied by the owner (588 × 164). Preserve its pixels, proportions, and colors across navigation, footers, product diagrams, and the site icon.
+The site uses `public/brand/lyra-logo.png` in navigation, footers, and product diagrams and `public/brand/lyra-icon.png` as the favicon. Both assets use the same transparent Lyra mark. The original APIGO logo remains available at `public/brand/apigo-logo.png`.
 
 `public/media/maas-fiber-flow.png` is generated decorative artwork (1672 × 941), stored separately from the official Logo. It contains no customer identities or real usage data. It is served locally and preloaded on the homepage. It remains the dominant hero artwork, with particles added as a separate decorative layer. It remains visible when JavaScript is unavailable. Reduced motion keeps the composition static.
 

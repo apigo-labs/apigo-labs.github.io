@@ -197,3 +197,25 @@ Commit `05a7417` passed Pages run `33860729726` and checks run `33860729869`. Th
 ### 发布验证
 
 提交 `05a7417` 通过 Pages 任务 `33860729726` 和检查任务 `33860729869`。生产浏览器的 WebP 图片状态为 `complete: true`，尺寸 1672 × 941；截图确认下半截光纤已完整显示，粒子仅叠加其上。生产浏览器验证通过。逐文件 HTTP 核验因保留的原 PNG 下载超时而未全部完成；浏览器已成功完整加载新版 WebP。
+
+# Lyra website branding / Lyra 站点品牌
+
+## English
+
+- [x] Confirm the gateway name and the website logo references.
+- [x] Add a transparent Lyra wordmark and matching favicon.
+- [x] Validate the website at both deployment prefixes.
+
+### Review
+
+Verified the wordmark and favicon in builds at `/` and `/website/`. Chrome loaded the wordmark and favicon paths on the home page, open source page, and both Docs indexes in desktop light mode and mobile dark mode.
+
+## 中文
+
+- [x] 核对网关名称与网站 Logo 的引用。
+- [x] 添加透明背景的 Lyra 字标和同款浏览器图标。
+- [x] 验证网站在两种部署前缀下的构建。
+
+### 验收
+
+`/` 和 `/website/` 两种构建均已核对字标和浏览器图标。在 Chrome 的桌面浅色和手机深色模式下，核对了首页、开源页和中英文文档入口的字标与浏览器图标路径。

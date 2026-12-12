@@ -197,6 +197,10 @@ h3 {
   width: 132px;
   height: auto;
 }
+:root[data-theme="dark"] img[src$="/brand/lyra-logo.png"],
+.immersive-site img[src$="/brand/lyra-logo.png"] {
+  filter: brightness(1.7);
+}
 #main-nav {
   display: flex;
   align-items: center;
